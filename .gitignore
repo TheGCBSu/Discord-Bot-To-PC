@@ -1,0 +1,5 @@
+node_modules/
+.env
+keymap.json
+channels.json
+users.json
